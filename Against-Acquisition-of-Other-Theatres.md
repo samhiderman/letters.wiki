@@ -14,7 +14,7 @@ Dear Members of the Board of Directors,
 
 I hope this letter finds you well. I am writing to express my deep concern and disappointment regarding recent actions taken by the Board of Directors of AMC ENTERTAINMENT HOLDINGS INC("AMC), particularly the decision to utilize company capital to acquire failed theatres. This decision has significantly increased our expenses and debt burden, and I find it both irresponsible and detrimental to the interests of shareholders.
 
-As a shareholder and someone who has invested their trust and financial resources in [Company Name], I had expected the Board to make decisions that would enhance the company’s value and ensure its long-term sustainability. However, the acquisition of failing theatres appears to be a risky and questionable investment, especially when it has led to a substantial increase in our financial obligations.
+As a shareholder and someone who has invested their trust and financial resources in AMC, I had expected the Board to make decisions that would enhance the company’s value and ensure its long-term sustainability. However, the acquisition of failing theatres appears to be a risky and questionable investment, especially when it has led to a substantial increase in our financial obligations.
 
 It is my belief that the primary duty of the Board is to safeguard and grow the assets of the company while acting in the best interests of shareholders. The decision to allocate company capital towards this venture seems contrary to this fundamental responsibility and raises serious concerns about the Board’s judgment.
 
